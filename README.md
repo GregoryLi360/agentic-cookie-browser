@@ -27,7 +27,7 @@ Example use cases:
 ## Quickstart
 
 ```bash
-pip install selenium
+pip install selenium requests
 # Firefox: geckodriver on PATH — https://github.com/mozilla/geckodriver/releases
 # Chrome: chromedriver on PATH — https://googlechromelabs.github.io/chrome-for-testing/
 
